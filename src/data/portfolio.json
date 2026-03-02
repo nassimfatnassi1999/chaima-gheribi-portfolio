@@ -1,0 +1,127 @@
+{
+  "profile": {
+    "name": "Chaima Ghribi",
+    "title": {
+      "en": "Full-Stack Engineer (Ruby on Rails)",
+      "fr": "Ingénieure Full-Stack (Ruby on Rails)"
+    },
+    "email": "chayma.gheribi@gmail.com",
+    "phone": "+21653821895",
+    "location": "Tunisia",
+    "linkedin": "www.linkedin.com",
+    "image": "/assets/profile.jpg"
+  },
+  "about": {
+    "en": "Computer engineer by training, currently working as a full-stack developer on a Ruby on Rails project. I combine strong backend best practices (Rails architecture, testing, RESTful APIs) with frontend development, and have practical knowledge of DevOps principles (CI/CD, Docker).",
+    "fr": "Ingénieure en informatique de formation, spécialisée en cloud, actuellement développeuse full-stack sur un projet Ruby on Rails. J'allie bonnes pratiques backend (architecture Rails, test, REST/API) et développement frontend, avec une connaissance pratique des principes DevOps (CI/CD, Docker)."
+  },
+  "skills": {
+    "backend": ["Ruby", "Ruby on Rails", "Sidekiq", "ActiveAdmin", "Metaprogramming Ruby"],
+    "frontend": ["JavaScript", "Stimulus", "Stimulus Reflex", "Vue.js", "React"],
+    "databases": ["PostgreSQL", "MSSQL"],
+    "devops": ["Docker", "Docker Compose", "Kubernetes", "Azure DevOps", "Jenkins"],
+    "cloud": ["Azure", "OpenStack"],
+    "monitoring": ["Grafana", "Prometheus", "SonarQube"],
+    "versioning": ["Git", "GitHub", "Azure Repos"],
+    "scripting": ["Bash", "Python"],
+    "other": [".NET", "Nest.js", "Java"],
+    "systems": ["Linux (Ubuntu/Debian)", "Microsoft"]
+  },
+  "languages": [
+    { "name": "Arabic", "level": "Native", "code": "ar" },
+    { "name": "French", "level": "C1", "code": "fr" },
+    { "name": "English", "level": "B2", "code": "en" },
+    { "name": "Chinese", "level": "A1", "code": "zh" }
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": {
+        "en": "Ruby on Rails Developer",
+        "fr": "Développeuse Ruby on Rails"
+      },
+      "company": "Yellowsys",
+      "project": "Private Corner (Fintech)",
+      "location": "Tunisia",
+      "period": {
+        "start": "2025-04",
+        "end": null,
+        "display": {
+          "en": "April 2025 - Present",
+          "fr": "Avril 2025 - Présent"
+        }
+      },
+      "description": {
+        "en": [
+          "Development and enhancement of a fintech application built with Ruby on Rails for institutional users",
+          "Implementation of reactive and dynamic user interfaces using Stimulus Reflex",
+          "Development and customization of the back office with ActiveAdmin (custom pages, filters, actions, role-based access control)",
+          "Use of Ruby metaprogramming to reduce code duplication and improve maintainability",
+          "Refactoring work on user management to improve code readability and performance",
+          "Close collaboration with product and engineering teams in an agile environment"
+        ],
+        "fr": [
+          "Développement et évolution d'une application fintech en Ruby on Rails destinée à des utilisateurs institutionnels",
+          "Mise en place d'interfaces réactives et dynamiques grâce à Stimulus Reflex",
+          "Développement et personnalisation du back-office avec ActiveAdmin",
+          "Utilisation de la métaprogrammation Ruby pour réduire la duplication de code",
+          "Travaux de refactorisation sur la gestion des utilisateurs",
+          "Collaboration étroite avec l'équipe produit et technique en agile"
+        ]
+      },
+      "technologies": ["Ruby", "Ruby on Rails", "JavaScript", "Stimulus", "Stimulus Reflex", "ActiveAdmin", "PostgreSQL", "Git"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": {
+        "en": "Graduation Project - Investment Reporting Platform",
+        "fr": "Projet Fin d'Études - Plateforme de Reporting d'Investissement"
+      },
+      "company": "Yellowsys",
+      "period": {
+        "en": "January 2025 - July 2025",
+        "fr": "Janvier 2025 - Juillet 2025"
+      },
+      "description": {
+        "en": "Design and development of a full-stack reporting application for the investment sector and financial document management. Deployment on Kubernetes for scalability and high availability with comprehensive monitoring.",
+        "fr": "Conception et développement d'une application fullstack pour reporting dans le domaine d'investissement et gestion des documents financiers. Déploiement sur Kubernetes pour scalabilité et haute disponibilité."
+      },
+      "technologies": ["ASP.NET", "Vuetify", "Docker", "Kubernetes", "Azure DevOps", "Grafana", "Prometheus", "AlertManager"]
+    }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "degree": {
+        "en": "Engineering Degree in Computer Science - Cloud Computing Specialization",
+        "fr": "Diplôme National d'Ingénieur en Informatique - Spécialité Cloud Computing"
+      },
+      "school": "ESPRIT (École Supérieure Privée d'Ingénierie et de Technologies)",
+      "period": "2021-2025"
+    },
+    {
+      "id": 2,
+      "degree": {
+        "en": "Pre-engineering in Mathematics and Physics",
+        "fr": "Diplôme Préparatoire en Mathématiques-Physique"
+      },
+      "school": "Institut Préparatoire aux Études d'Ingénieurs de Nabeul",
+      "period": "2019-2021"
+    },
+    {
+      "id": 3,
+      "degree": {
+        "en": "High School Diploma in Mathematics",
+        "fr": "Baccalauréat en Mathématiques"
+      },
+      "school": "Lycée Hamouda Pecha Manouba",
+      "period": "2015-2019",
+      "honors": {
+        "en": "With Honors",
+        "fr": "Avec Mention"
+      }
+    }
+  ]
+}

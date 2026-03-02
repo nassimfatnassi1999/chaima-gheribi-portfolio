@@ -1,0 +1,277 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-surface-950 text-white overflow-x-hidden;
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    line-height: 1.55;
+  }
+
+  /* Custom scrollbar */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-surface-950;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gradient-to-b from-primary-500 to-accent-500 rounded-full;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    @apply from-primary-400 to-accent-400;
+  }
+
+  *:focus-visible {
+    @apply outline-none ring-2 ring-primary-500 ring-offset-2 ring-offset-surface-900;
+  }
+
+  ::selection {
+    @apply bg-primary-500/30 text-white;
+  }
+}
+
+@layer components {
+  .section-heading {
+    @apply font-bold text-center mb-12 sm:mb-16;
+    font-size: clamp(2rem, 5vw, 4rem);
+    line-height: 1.1;
+    background: linear-gradient(135deg, #c084fc, #22d3ee, #a855f7);
+    background-size: 200% 200%;
+    animation: gradient-x 3s ease infinite;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .glass {
+    @apply bg-white/[0.05] backdrop-blur-xl border border-white/[0.08] shadow-xl;
+  }
+
+  .glass-strong {
+    @apply bg-white/[0.08] backdrop-blur-2xl border border-white/[0.12] shadow-2xl;
+  }
+
+  .card-hover {
+    @apply transition-all duration-500 hover:border-primary-500/40 hover:shadow-lg hover:shadow-primary-500/10 hover:-translate-y-1;
+  }
+
+  .gradient-border {
+    position: relative;
+    border: none;
+  }
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    padding: 1px;
+    background: linear-gradient(135deg, #a855f7, #22d3ee);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  .btn-primary {
+    @apply px-8 py-3 bg-gradient-to-r from-primary-500 to-accent-500 rounded-full text-white font-semibold 
+    hover:shadow-lg hover:shadow-primary-500/30 transition-all duration-300 hover:scale-105 active:scale-95
+    relative overflow-hidden;
+  }
+  .btn-primary::after {
+    content: '';
+    @apply absolute inset-0 bg-white/20 translate-x-[-100%] skew-x-12;
+    transition: transform 0.5s;
+  }
+  .btn-primary:hover::after {
+    transform: translateX(100%) skewX(-12deg);
+  }
+
+  .btn-outline {
+    @apply px-8 py-3 border-2 border-primary-500/50 rounded-full text-primary-400 font-semibold 
+    hover:bg-primary-500/10 hover:border-primary-400 transition-all duration-300 hover:scale-105 active:scale-95;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-primary-400 via-accent-400 to-primary-400 bg-clip-text text-transparent;
+    background-size: 200% auto;
+    animation: gradient-x 3s linear infinite;
+  }
+
+  .tag {
+    @apply px-3 py-1.5 text-sm rounded-full bg-surface-800/80 text-gray-300 border border-white/5
+    hover:bg-primary-500/15 hover:text-primary-300 hover:border-primary-500/30 transition-all duration-300 cursor-default;
+  }
+
+  .tag-accent {
+    @apply px-3 py-1.5 text-xs rounded-full bg-gradient-to-r from-primary-500/10 to-accent-500/10 
+    text-primary-300 border border-primary-500/20;
+  }
+}
+
+@layer utilities {
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+.terminal-cursor {
+  animation: terminal-blink 1s steps(1, end) infinite;
+}
+
+.terminal-shell {
+  container-type: inline-size;
+}
+
+.terminal-line {
+  font-size: 0.75rem;
+}
+
+@container (min-width: 640px) {
+  .terminal-line {
+    font-size: 0.875rem;
+  }
+}
+
+@container (min-width: 768px) {
+  .terminal-line {
+    font-size: 1rem;
+  }
+}
+
+.matrix-rain {
+  position: absolute;
+  top: -130%;
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 10px;
+  line-height: 1.35;
+  white-space: pre;
+  animation-name: matrix-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.terminal-glitch {
+  animation: terminal-glitch 0.2s linear 1;
+}
+
+@keyframes terminal-blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes matrix-fall {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.5;
+  }
+  90% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translateY(320%);
+    opacity: 0;
+  }
+}
+
+@keyframes terminal-glitch {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-1px, 1px);
+  }
+  40% {
+    transform: translate(2px, -1px);
+  }
+  60% {
+    transform: translate(-2px, 0);
+  }
+  80% {
+    transform: translate(1px, 1px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+/* Light mode overrides */
+html:not(.dark) body {
+  @apply bg-surface-50 text-surface-900;
+}
+
+html:not(.dark) .glass {
+  @apply bg-white/60 border-white/40;
+}
+
+html:not(.dark) .glass-strong {
+  @apply bg-white/70 border-white/50;
+}
+
+html:not(.dark) ::-webkit-scrollbar-track {
+  @apply bg-surface-100;
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  .card-hover {
+    transform: none !important;
+    box-shadow: none !important;
+  }
+
+  .btn-primary::after {
+    display: none;
+  }
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  min-height: 44px;
+}
